@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rooted & Radiant | Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Work+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blush: #fdf4ef;
+      --green: #cfe0d5;
+      --latte: #c7a98a;
+      --dark: #4a3f35;
+      --white: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Work Sans', sans-serif;
+      background: var(--blush);
+      color: var(--dark);
+    }
+
+    header {
+      background: var(--white);
+      padding: 2rem;
+      text-align: center;
+      border-bottom: 1px solid var(--latte);
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      margin: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 600;
+    }
+
+    .hero {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--latte);
+      color: var(--white);
+      padding: 0.75rem 1.5rem;
+      border-radius: 0.5rem;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 1.5rem;
+      transition: background 0.3s ease;
+    }
+
+    .button:hover {
+      background: var(--dark);
+    }
+
+    footer {
+      background: var(--white);
+      text-align: center;
+      padding: 2rem;
+      margin-top: 4rem;
+      border-top: 1px solid var(--latte);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Rooted & Radiant</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>11 Million Mothers: Rooted in Rituals. Radiant in Rhythm.</h2>
+    <p>Helping mothers create calm, connected lives through intentional structure, beautiful habits and real community.</p>
+    <a href="courses.html" class="button">Explore Courses</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Rooted & Radiant. All rights reserved.</p>
+  </footer>
+</body>
+</html>
